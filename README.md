@@ -6,8 +6,6 @@ The application demonstrates key software engineering concepts such as network p
 
 This project is designed as a learning tool for students and developers interested in Java networking and real-time data systems.  ￼
 
-⸻
-
 Purpose of the Project
 
 The purpose of this project is to:
@@ -19,7 +17,6 @@ The purpose of this project is to:
 
 This project also helps developers understand how distributed systems can collect and present real-time environmental information.
 
-⸻
 
 Features
 
@@ -67,7 +64,6 @@ Server
 	•	Processes client requests
 	•	Handles multiple users using threads
 
-⸻
 
 Technologies Used
 	•	Java
@@ -76,7 +72,6 @@ Technologies Used
 	•	Multithreading
 	•	Client-Server Architecture
 
-⸻
 
 How It Works
 	1.	The server starts and listens for incoming connections.
